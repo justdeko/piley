@@ -19,7 +19,11 @@ kotlin {
     }
     android {
         namespace = "com.dk.piley"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
         minSdk = 31
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_17)
